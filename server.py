@@ -1,4 +1,3 @@
-import utils.session
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from urllib.parse import urlparse
